@@ -1,2 +1,1 @@
-**Home**
-* [Home] (https://github.com/BraedanM/201-Game/wiki)
+* [Home](https://github.com/BraedanM/201-Game/wiki)
