@@ -5,8 +5,8 @@
  * [High Concept]()
  * [Unique Selling Points]()
 
- **[Project Parameters]()**
+ **[Project Parameters](https://github.com/BraedanM/201-Game/wiki/Project-Parameters)**
 
- **[Gameplay Overview]()**
+ **[Gameplay Overview](https://github.com/BraedanM/201-Game/wiki/Gameplay-Overview)**
 
-**[UI]()**
+**[UI](https://github.com/BraedanM/201-Game/wiki/UI)**
