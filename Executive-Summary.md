@@ -10,5 +10,7 @@ This game will be a top down roguelite shoot'em up that will have both open and 
 
 Their will be very light story as a basic reason why the player character is fighting enemies over and over. This will be inspired from the [Persona 4 Arena](https://en.wikipedia.org/wiki/Persona_4_Arena#) story where a character's backstory is they are a robot that fought other robots to gain experience and take combat data from the defeated ones. This game will have it similar where the area you play in is a training ground for your player character and gets stronger from each play session.
 
+I decided to choose this because I have limited skills and time. I want to make a game that can be completed with enough features and can be played for a good amount of time with what's there. A roguelite shoot'em up to me is something simple but effective and can be made with basic game development skills
+
 
 
