@@ -12,5 +12,16 @@ Their will be very light story as a basic reason why the player character is fig
 
 I decided to choose this because I have limited skills and time. I want to make a game that can be completed with enough features and can be played for a good amount of time with what's there. A roguelite shoot'em up to me is something simple but effective and can be made with basic game development skills
 
+## Unique Selling Points
 
+* Gameplay begins straight away when a new/load game is pressed.
+* Addictive gameplay through upgrades and fast gameplay.
+* Difficulty increases with time making it constantly challenging.
+* Open and enclosed spaces to vary the challenge and combat.
+
+Target Audience
+
+The target audience is anyone who wants to play a quick game with a quick challenge. They also want this game to be quick to the point, minimal story and focuses on gameplay. The age range would range from 10+ and the controls will be simple enough for this age group.
+
+I hope that this game is set apart from other games by using a mix enclosed and open spaces to create a variation in challenge. In Vampire Survivors, they have a lot of open spaces and its challenge is to overwhelm you with lots of enemies and then stronger ones. This is where I want to tone the amount down by taking the challenge to how the play area is set up. 
 
