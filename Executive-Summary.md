@@ -2,9 +2,13 @@
 
 ## Mission Statement
 
-An addictive roguelite shoot'em up inspired by Vampire survivors in 3D.
+An addictive roguelite shoot'em up inspired by [Vampire Survivors](https://en.wikipedia.org/wiki/Vampire_Survivors) in 3D.
 
 ## High Concept
 
-This game will be a top down roguelite shoot'em up that will have both open and enclosed spaces. The goal is to survive as long as possible against hoards of enemies. The player will earn points as they play to upgrade there stats and unlock special abilities. As the active game progresses, the enemies will get harder. This is where those upgraded abilities and stats come in to help aid the player.
+This game will be a top down roguelite shoot'em up that will have both open and enclosed spaces. The goal is to survive as long as possible against hoards of enemies. The player will earn points as they play to upgrade there stats and unlock special abilities. As the active game progresses, the enemies will get harder. This is where those upgraded abilities and stats come in to help aid the player. As they get stronger and stronger they can last longer and beat their previous score and time. This means the game can go on and on and keep being challenging. 
+
+Their will be very light story as a basic reason why the player character is fighting enemies over and over. This will be inspired from the [Persona 4 Arena](https://en.wikipedia.org/wiki/Persona_4_Arena#) story where a character's backstory is they are a robot that fought other robots to gain experience and take combat data from the defeated ones. This game will have it similar where the area you play in is a training ground for your player character and gets stronger from each play session.
+
+
 
