@@ -61,6 +61,8 @@ The project duration is from when assessment 2 starts and to its due date. This 
 
 Unity is the game engine we are learning so that is why its being used plus C# is used primarily used in Unity.
 
+I chose Windows to develop for as I use Windows as an OS and it is the easiest to create for. I can also test and get the most accurate results I can get out of the platform choices.
+
 The requirements come from what is needed to develop in Unity from their website. I also used todays standards in RAM and the latest Windows.
 
 I chose those methods because with little experience I want to see the things I plan actually work sooner rather than later. Making sure small steps of progress are made, complete and working. I believe this will ensure the game is finished in time and is working. doing something like the waterfall method could cause problems as the planning is coming from a place of inexperience and will most likely need changing on the way which waterfall can not do.
