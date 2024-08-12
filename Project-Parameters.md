@@ -4,17 +4,17 @@
 
 Limited experience, time and only use of free assets.
 
-**Project Duration:** 19/08/24 - 15/09/24
+**Project Duration:** 19/08/24 - 15/09/24 (The time when planning finishes to the due date)
 
-**Alpha Due:** 15/09/24
+**Alpha Due:** 15/09/24 (The due date)
 
-**Game Engine:** Unity
+**Game Engine:** Unity (Free game development engine)
 
 ***
 
-**Target Platform:** Computer (Windows)
+**Target Platform:** Computer (Windows) (Easiest to create for)
 
-**Minimum Requirements:** 
+**Minimum Requirements:** (from Unity for running the game engine)
 
 OS: Windows 7 or above (64bit) 
 
@@ -37,14 +37,15 @@ RAM: 16GB or more
 ***
 
  
-**Primary Programming Language:** C#
+**Primary Programming Language:** C# (Used for Unity)
 
-**Team Size:** 1, main developer and planner.
+**Team Size:** 1, main developer and planner. (Solo Assessment)
 
-**Project Methodology:** Agile with a mix of Scrum and Rapid Application Development
+**Project Methodology:** Agile with a mix of Scrum and Rapid Application Development to combine the speed and light planning.
 
-**Budget:** $0
+**Budget:** $0 (Using free Assets)
 
-**Software Supported:** ///
+**Software Supported:** Unity, Windows
 
 **Target Audience:**
+
