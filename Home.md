@@ -1,6 +1,6 @@
 # **201 Technical Design for Software**
 
-**Game name pending**
+**Game name: RAM: Rewritten**
 
 **Developer: Braedan**
 
