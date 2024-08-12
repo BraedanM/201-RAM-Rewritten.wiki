@@ -49,3 +49,18 @@ RAM: 16GB or more
 
 **Target Audience:**
 
+(As seen in Executive Summary)
+The target audience is anyone who wants to play a quick game with a quick challenge. They also want this game to be quick to the point, minimal story and focuses on gameplay. The age range would range from 10+ and the controls will be simple enough for this age group.
+
+
+***
+
+## **Reasons for choices:**
+
+The project duration is from when assessment 2 starts and to its due date. This gives me the most time possible.
+
+Unity is the game engine we are learning so that is why its being used plus C# is used primarily used in Unity.
+
+The requirements come from what is needed to develop in Unity from their website. I also used todays standards in RAM and the latest Windows.
+
+I chose those methods because with little experience I want to see the things I plan actually work sooner rather than later. Making sure small steps of progress are made, complete and working. I believe this will ensure the game is finished in time and is working. doing something like the waterfall method could cause problems as the planning is coming from a place of inexperience and will most likely need changing on the way which waterfall can not do.
