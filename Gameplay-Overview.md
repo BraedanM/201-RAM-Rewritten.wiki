@@ -18,7 +18,7 @@
 
 ### User Interface
 
-**Title Screen:** This includes "Start Game", "Load Game", "Story (Light description of basic story)" and "Settings".
+**Title Screen:** This includes "Start Game", "Load Game", "Story (Light description of basic story)", "Settings", and "Exit Game".
 
 **Settings** will have basic things to change like the possibility of button remapping.
 
