@@ -22,7 +22,7 @@
 
 **Settings** will have basic things to change like the possibility of button remapping.
 
-**Pause Menu:** This includes the options to "Restart", "Save and Exit" and "Exit"
+**Pause Menu:** This includes the options to "Resume", "Settings", "Restart", "Save Game" and "Exit"
 
 **HUD:**   
 Health will be at the bottom left with some inspiration from [Cruelty Squad](https://en.wikipedia.org/wiki/Cruelty_Squad)'s unique stylised design.  
