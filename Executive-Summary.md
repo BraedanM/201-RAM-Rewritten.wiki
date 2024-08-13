@@ -19,7 +19,7 @@ I decided to choose this because I have limited skills and time. I want to make 
 * Difficulty increases with time making it constantly challenging.
 * Open and enclosed spaces to vary the challenge and combat.
 
-Target Audience
+**Target Audience**
 
 The target audience is anyone who wants to play a quick game with a quick challenge. They also want this game to be quick to the point, minimal story and focuses on gameplay. The age range would range from 10+ and the controls will be simple enough for this age group. This game will appeal to casual and hardcore players. Casual players can increase their stats or gain abilities which will make the earlier stages easier and let them get further. Hardcore players can choose not to do this and rely on their skills alone to last. 
 
