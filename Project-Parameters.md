@@ -45,7 +45,7 @@ RAM: 16GB or more
 
 **Budget:** $0 (Using free Assets)
 
-**Software Supported:** Unity, Windows, Visual Studio
+**Software Supported:** Unity, Windows, Visual Studio, Figma, Github
 
 **Target Audience:**
 
