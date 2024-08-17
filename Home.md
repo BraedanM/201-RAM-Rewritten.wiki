@@ -4,6 +4,8 @@
 
 **Developer: Braedan**
 
+***Note: There are some links that can be clicked, that link to the game referenced or image reference***
+
 ## Table of Contents
 
 * Executive Summary
